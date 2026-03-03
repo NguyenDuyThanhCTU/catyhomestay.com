@@ -1,0 +1,31 @@
+/* Ẩn ngày bị disable */
+.react-datepicker__day--disabled {
+  color: #ccc !important;
+  background-color: #f3f3f3 !important;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+/* Style chung */
+.react-datepicker {
+  font-family: var(--font-inter), sans-serif !important;
+  border: 1px solid #eee !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.react-datepicker__header {
+  background-color: white !important;
+  border-bottom: 1px solid #eee !important;
+}
+
+.react-datepicker__day--selected {
+  background-color: #0f172a !important;
+  /* Màu đen của web bạn */
+  color: white !important;
+}
+
+.react-datepicker__day:hover:not(.react-datepicker__day--disabled) {
+  background-color: #d4a373 !important;
+  /* Màu Primary */
+  color: white !important;
+}
