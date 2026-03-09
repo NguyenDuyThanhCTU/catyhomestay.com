@@ -5,7 +5,7 @@ export default function AboutHero() {
     <section className="relative h-[60vh] w-full flex items-center justify-center">
       <div className="absolute inset-0">
         <Image
-          src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7570470059726_ad0501e4a90051b1bd13b649e022e79b.jpg?alt=media&token=769ee808-cb85-4dfb-91cd-99b0953e0965"
+          src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7595016259914_b16dd2c68d77d7c42d0a00aac6046a89.jpg?alt=media&token=20c5eb6f-c278-45a3-a07f-ff61431d3092"
           alt="Da Lat City"
           fill
           className="object-cover brightness-75"

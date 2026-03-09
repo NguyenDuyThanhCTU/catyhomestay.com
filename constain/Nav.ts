@@ -2,7 +2,7 @@ export const navLinks = [
   { name: "Đặt phòng", href: "/dat-phong" },
   {
     name: "Đặt qua booking",
-    href: "https://www.booking.com/hotel/vn/pham-gia-homestay--ninh-binh.vi.html",
+    href: "https://www.facebook.com/profile.php?id=61588427480390",
   },
 
   { name: "Dịch vụ", href: "/dich-vu" },

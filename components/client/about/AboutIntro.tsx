@@ -25,7 +25,7 @@ export default function AboutIntro() {
           </div>
           <div className="relative h-[400px] w-full shadow-xl rounded-sm overflow-hidden">
             <Image
-              src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7571947251439_9d1f6cd4fb78bc400d164a26b5c6a249.jpg?alt=media&token=82312692-fcbb-48af-a2b7-caf8efa8b793"
+              src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7595016256786_3ed50c6679d8b5d21ccedd04a8a4606f.jpg?alt=media&token=2d45945b-d47c-469e-ba31-fba26f311fd3"
               alt="Experience"
               fill
               className="object-cover hover:scale-105 transition-transform duration-700"
@@ -37,7 +37,7 @@ export default function AboutIntro() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="relative h-[400px] w-full shadow-xl rounded-sm overflow-hidden order-2 md:order-1">
             <Image
-              src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7571947248915_4b59b98e8db16f017788c639cfef5cba.jpg?alt=media&token=4248f2de-2b70-4713-b18b-b7f299d9129b"
+              src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7595016268877_147f8fe38bfbc3733ab0e308d01812ba.jpg?alt=media&token=bb103396-a755-42ef-b44d-b0d28dc3589b"
               alt="Quiet Space"
               fill
               className="object-cover hover:scale-105 transition-transform duration-700"

@@ -27,7 +27,7 @@ export default function About() {
           {/* Image Grid */}
           <div className="relative h-[400px] md:h-[500px] w-full rounded-lg overflow-hidden shadow-xl">
             <Image
-              src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7571947251439_9d1f6cd4fb78bc400d164a26b5c6a249.jpg?alt=media&token=82312692-fcbb-48af-a2b7-caf8efa8b793"
+              src="https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7595016265766_2e258d9b6a7bff99360249a4dee735c0.jpg?alt=media&token=77ca65c3-9480-49ca-a32a-57b058fc3b9d"
               alt="About Caty Homestay "
               fill
               className="object-cover hover:scale-105 transition-transform duration-700"

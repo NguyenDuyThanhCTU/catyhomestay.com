@@ -15,7 +15,7 @@ export default function Difference() {
     {
       title: "Khuôn viên mát mẻ, thư giãn",
       image:
-        "https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7571947248915_4b59b98e8db16f017788c639cfef5cba.jpg?alt=media&token=4248f2de-2b70-4713-b18b-b7f299d9129b",
+        "https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7595016259914_b16dd2c68d77d7c42d0a00aac6046a89.jpg?alt=media&token=20c5eb6f-c278-45a3-a07f-ff61431d3092",
     },
   ];
 

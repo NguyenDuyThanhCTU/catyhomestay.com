@@ -15,7 +15,7 @@ const historyData = [
       "Nâng cấp toàn bộ hệ thống phòng ốc, mở rộng khu vực sân vườn và bổ sung thêm các tiện ích BBQ.",
     side: "right",
     image:
-      "https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7571947243473_d7d4af9c42d7486fb4dca98ca8f5421f.jpg?alt=media&token=96593734-3e16-4811-9240-920f11bf1513",
+      "https://firebasestorage.googleapis.com/v0/b/isuzusuzukisoctrang.appspot.com/o/z7595016263618_f6c2b64f59cf2cda41dbdb75cfa3a2a3.jpg?alt=media&token=db5d333b-4e70-4057-991d-eacef5fc4ff4",
   },
   {
     year: "2021 Sụt Lún",
